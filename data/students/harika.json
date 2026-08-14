@@ -1,11 +1,11 @@
 {
-  "id": "harika",
-  "name": "Harika",
-  "state": "Telangana",
-  "city": "Hyderabad",
+  "id": "Rohith",
+  "name": "R S S P Rohith",
+  "state": "AP",
+  "city": "Tirupati",
   "lat": 17.38,
   "lng": 78.49,
   "interests": ["Design", "Product", "Photography"],
-  "quote": "Good design is invisible until it's gone.",
+  "quote": "choices have consequences",
   "github": "harika"
 }
